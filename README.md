@@ -6,3 +6,8 @@ Projet de versionning du code avec un ensemble de fonction dans un package
 - Fonction de multiplication ou d'addition 
 - Fonction d'addition ou de soustraction 
 - Fonction recursuve 
+
+## Fonction de fusion 
+
+Cette fonctionnalité permet de fusionner les differents éléments d'une liste A et d'une liste B pour ne donner qu'une seul list C 
+Les éléments peuvent etre tous des chiffres pairs ou impaires 
