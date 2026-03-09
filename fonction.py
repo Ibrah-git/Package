@@ -24,3 +24,16 @@ def calculation(a,b):
 resultat=calculation(40,10)
 print (resultat)
 
+
+def argu(a,b):
+    sql=a*b 
+    
+    ### Mise en place de la 2ème fonction 
+    def addition(a,b):
+        return a+b
+        ### Addition 
+    add=addition(a,b)
+    return add + 5 
+
+resultat=argu(10,5)
+print(resultat) 
