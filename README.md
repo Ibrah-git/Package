@@ -11,3 +11,10 @@ Projet de versionning du code avec un ensemble de fonction dans un package
 
 Cette fonctionnalité permet de fusionner les differents éléments d'une liste A et d'une liste B pour ne donner qu'une seul list C 
 Les éléments peuvent etre tous des chiffres pairs ou impaires 
+
+## Fonction de Calcule des moyennes 
+
+ Cette fonction prend en entrée une liste de dictionnaires représentant les étudiants d'une promotion
+    , où chaque dictionnaire contient le nom de l'étudiant et une liste de ses notes
+    . La fonction retourne un dictionnaire où les clés sont les noms des étudiants 
+    et les valeurs sont leurs moyennes arrondies à deux décimales.
